@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-fredoka {
+  font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+}
+
+.font-cursive {
+  font-family: 'Caveat', cursive, sans-serif;
+}
+
+.font-script {
+  font-family: 'Playpen Sans', cursive, sans-serif;
+}
+
+/* Custom bounce and wave animations for engaging kids interaction */
+@keyframes soft-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 2s infinite ease-in-out;
+}
+
